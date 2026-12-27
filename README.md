@@ -1,0 +1,85 @@
+# Awesome AI Reverse Engineering Tools
+
+[简体中文](README_zh-CN.md) · [Filter and compare on RE:VERSE](https://www.rev123.cc/)
+
+A field guide to 38 public projects. Start with the target platform, then check what fits your existing workflow.
+
+## Three checks before installing
+
+1. Do you need a workflow or a connection? Skills usually describe procedures. MCP servers expose tools to compatible clients. Companion tools may require another project.
+2. Which software do you already have? For a team using Ghidra, check the supported plugin version, client and OS first.
+3. What access is needed? Check data handling, licensing and write permissions. Treat undocumented support as unknown.
+
+Multi-platform projects appear only under Cross-platform. Each row links to the original repository and a bilingual profile. Entries are based on public documentation, not installation tests. Use only on your own or authorized projects.
+
+## Web / JavaScript (19)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [WhiteNightShadow/hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/hello/) |
+| [Fausto-404/js-reverse-automation--skill](https://github.com/Fausto-404/js-reverse-automation--skill) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/js-automation/) |
+| [wuji66dde/jshook-skill](https://github.com/wuji66dde/jshook-skill) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/jshook-skill/) |
+| [lwjjike/xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/xbs/) |
+| [zhizhuodemao/js-env-patcher](https://github.com/zhizhuodemao/js-env-patcher) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/js-env-patcher/) |
+| [715494637/reverse-skill](https://github.com/715494637/reverse-skill) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/reverse/) |
+| [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Skill | Web / JavaScript | [Details](https://www.rev123.cc/tools/hack-skills/) |
+| [NoOne-hub/JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/jsr/) |
+| [WhiteNightShadow/camoufox-reverse-mcp](https://github.com/WhiteNightShadow/camoufox-reverse-mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/camoufox-reverse/) |
+| [zhizhuodemao/js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/js-reverse-mcp/) |
+| [vs-olitus/AntiDebug_Breaker_mcp](https://github.com/vs-olitus/AntiDebug_Breaker_mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/antidebug/) |
+| [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/jshookmcp/) |
+| [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/ruishu/) |
+| [wxhzhwxhzh/DrissionPageMCP](https://github.com/wxhzhwxhzh/DrissionPageMCP) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/drissionpage/) |
+| [whit3rabbit/camoufox-mcp](https://github.com/whit3rabbit/camoufox-mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/camoufox/) |
+| [heizaheiza/Charles-mcp](https://github.com/heizaheiza/Charles-mcp) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/charles/) |
+| [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | MCP | Web / JavaScript | [Details](https://www.rev123.cc/tools/anything-analyzer/) |
+| [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | Companion tool | Web / JavaScript | [Details](https://www.rev123.cc/tools/firefox-reverse/) |
+| [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | Companion tool | Web / JavaScript | [Details](https://www.rev123.cc/tools/patchright/) |
+
+## Native binaries (6)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | MCP | Native binaries | [Details](https://www.rev123.cc/tools/ida-pro/) |
+| [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | Native binaries | [Details](https://www.rev123.cc/tools/ida-rs/) |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | Native binaries | [Details](https://www.rev123.cc/tools/ghidra/) |
+| [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | Native binaries | [Details](https://www.rev123.cc/tools/binary-ninja/) |
+| [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | Companion tool | Native binaries | [Details](https://www.rev123.cc/tools/ida-no-mcp/) |
+| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | Companion tool | Native binaries | [Details](https://www.rev123.cc/tools/rikugan/) |
+
+## Android (6)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | Skill | Android | [Details](https://www.rev123.cc/tools/android/) |
+| [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | MCP | Android | [Details](https://www.rev123.cc/tools/jadx/) |
+| [zhizhuodemao/frida-mcp](https://github.com/zhizhuodemao/frida-mcp) | MCP | Android | [Details](https://www.rev123.cc/tools/frida/) |
+| [zhizhuodemao/android_proxy_mcp](https://github.com/zhizhuodemao/android_proxy_mcp) | MCP | Android | [Details](https://www.rev123.cc/tools/android-proxy/) |
+| [zhizhuodemao/adb-mcp](https://github.com/zhizhuodemao/adb-mcp) | MCP | Android | [Details](https://www.rev123.cc/tools/adb/) |
+| [fyrlove/r0re](https://github.com/fyrlove/r0re) | Companion tool | Android | [Details](https://www.rev123.cc/tools/r0re/) |
+
+## iOS (1)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [witchan/ios-mcp](https://github.com/witchan/ios-mcp) | MCP | iOS | [Details](https://www.rev123.cc/tools/ios-mcp/) |
+
+## Mini apps (1)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [zhizhuodemao/miniapp-cdp-mcp](https://github.com/zhizhuodemao/miniapp-cdp-mcp) | MCP | Mini apps | [Details](https://www.rev123.cc/tools/miniapp-cdp/) |
+
+## Cross-platform (5)
+
+| Repository | Type | Platform | Profile |
+| --- | --- | --- | --- |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Skill | Web / JavaScript, Android, Native binaries | [Details](https://www.rev123.cc/tools/reverse-router/) |
+| [manyuegong33/r0crawl_skills](https://github.com/manyuegong33/r0crawl_skills) | Skill pack | Web / JavaScript, Android, iOS, Native binaries | [Details](https://www.rev123.cc/tools/r0/) |
+| [RuoJi6/ctf-prompt-converter](https://github.com/RuoJi6/ctf-prompt-converter) | Skill | Web / JavaScript, Native binaries | [Details](https://www.rev123.cc/tools/ctf-prompts/) |
+| [s7safe/android-h1](https://github.com/s7safe/android-h1) | Skill | Android, iOS | [Details](https://www.rev123.cc/tools/android-h1/) |
+| [president-xd/revula](https://github.com/president-xd/revula) | MCP | Android, Native binaries | [Details](https://www.rev123.cc/tools/revula/) |
+
+## Contributions and credits
+
+Suggest a project or correction in Issues with a primary source. Thanks to the maintainers and [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) for discovery leads. Check each repository for its own license.

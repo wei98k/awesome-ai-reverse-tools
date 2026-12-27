@@ -1,0 +1,85 @@
+# AI 逆向工具选型清单
+
+[English](README.md) · [在 RE:VERSE 中筛选与对比](https://www.rev123.cc/zh/)
+
+收录 38 个公开项目。只想知道从哪看？先选目标平台，再按你的工作环境排除不合适的项目。
+
+## 选型前先问三件事
+
+1. 缺的是方法还是软件连接？Skill 通常整理工作步骤；MCP 服务让兼容的 AI 客户端调用工具。配套工具不一定能单独使用。
+2. 已有桌面工具吗？例如团队在用 Ghidra，先核对插件支持的版本、客户端和操作系统，再决定是否安装。
+3. 需要哪些权限？先查数据去向、许可证和默认读写范围。资料未注明时，记录为未知，不默认兼容。
+
+多平台项目仅在「跨平台」列出。左侧是原仓库，右侧是双语资料页。收录依据公开文档，不代表安装实测。仅用于自有或获授权的项目。
+
+## Web / JavaScript (19)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [WhiteNightShadow/hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/hello/) |
+| [Fausto-404/js-reverse-automation--skill](https://github.com/Fausto-404/js-reverse-automation--skill) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/js-automation/) |
+| [wuji66dde/jshook-skill](https://github.com/wuji66dde/jshook-skill) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/jshook-skill/) |
+| [lwjjike/xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/xbs/) |
+| [zhizhuodemao/js-env-patcher](https://github.com/zhizhuodemao/js-env-patcher) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/js-env-patcher/) |
+| [715494637/reverse-skill](https://github.com/715494637/reverse-skill) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/reverse/) |
+| [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Skill | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/hack-skills/) |
+| [NoOne-hub/JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/jsr/) |
+| [WhiteNightShadow/camoufox-reverse-mcp](https://github.com/WhiteNightShadow/camoufox-reverse-mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/camoufox-reverse/) |
+| [zhizhuodemao/js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/js-reverse-mcp/) |
+| [vs-olitus/AntiDebug_Breaker_mcp](https://github.com/vs-olitus/AntiDebug_Breaker_mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/antidebug/) |
+| [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/jshookmcp/) |
+| [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/ruishu/) |
+| [wxhzhwxhzh/DrissionPageMCP](https://github.com/wxhzhwxhzh/DrissionPageMCP) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/drissionpage/) |
+| [whit3rabbit/camoufox-mcp](https://github.com/whit3rabbit/camoufox-mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/camoufox/) |
+| [heizaheiza/Charles-mcp](https://github.com/heizaheiza/Charles-mcp) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/charles/) |
+| [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | MCP | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/anything-analyzer/) |
+| [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | 工具 / 配套 | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/firefox-reverse/) |
+| [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | 工具 / 配套 | Web / JavaScript | [详情](https://www.rev123.cc/zh/tools/patchright/) |
+
+## 原生二进制 (6)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | MCP | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/ida-pro/) |
+| [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/ida-rs/) |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/ghidra/) |
+| [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/binary-ninja/) |
+| [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | 工具 / 配套 | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/ida-no-mcp/) |
+| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 工具 / 配套 | 原生二进制 | [详情](https://www.rev123.cc/zh/tools/rikugan/) |
+
+## Android (6)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | Skill | Android | [详情](https://www.rev123.cc/zh/tools/android/) |
+| [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | MCP | Android | [详情](https://www.rev123.cc/zh/tools/jadx/) |
+| [zhizhuodemao/frida-mcp](https://github.com/zhizhuodemao/frida-mcp) | MCP | Android | [详情](https://www.rev123.cc/zh/tools/frida/) |
+| [zhizhuodemao/android_proxy_mcp](https://github.com/zhizhuodemao/android_proxy_mcp) | MCP | Android | [详情](https://www.rev123.cc/zh/tools/android-proxy/) |
+| [zhizhuodemao/adb-mcp](https://github.com/zhizhuodemao/adb-mcp) | MCP | Android | [详情](https://www.rev123.cc/zh/tools/adb/) |
+| [fyrlove/r0re](https://github.com/fyrlove/r0re) | 工具 / 配套 | Android | [详情](https://www.rev123.cc/zh/tools/r0re/) |
+
+## iOS (1)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [witchan/ios-mcp](https://github.com/witchan/ios-mcp) | MCP | iOS | [详情](https://www.rev123.cc/zh/tools/ios-mcp/) |
+
+## 小程序 (1)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [zhizhuodemao/miniapp-cdp-mcp](https://github.com/zhizhuodemao/miniapp-cdp-mcp) | MCP | 小程序 | [详情](https://www.rev123.cc/zh/tools/miniapp-cdp/) |
+
+## 跨平台 (5)
+
+| 原仓库 | 类型 | 平台 | 选型资料 |
+| --- | --- | --- | --- |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Skill | Web / JavaScript, Android, 原生二进制 | [详情](https://www.rev123.cc/zh/tools/reverse-router/) |
+| [manyuegong33/r0crawl_skills](https://github.com/manyuegong33/r0crawl_skills) | Skill 包 | Web / JavaScript, Android, iOS, 原生二进制 | [详情](https://www.rev123.cc/zh/tools/r0/) |
+| [RuoJi6/ctf-prompt-converter](https://github.com/RuoJi6/ctf-prompt-converter) | Skill | Web / JavaScript, 原生二进制 | [详情](https://www.rev123.cc/zh/tools/ctf-prompts/) |
+| [s7safe/android-h1](https://github.com/s7safe/android-h1) | Skill | Android, iOS | [详情](https://www.rev123.cc/zh/tools/android-h1/) |
+| [president-xd/revula](https://github.com/president-xd/revula) | MCP | Android, 原生二进制 | [详情](https://www.rev123.cc/zh/tools/revula/) |
+
+## 投稿与致谢
+
+通过 Issues 推荐项目或纠错，请附一手来源。感谢各项目维护者及 [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) 提供线索。项目各自的许可证以原仓库为准。
