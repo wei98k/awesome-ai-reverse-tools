@@ -2,7 +2,7 @@
 
 [简体中文](README_zh-CN.md) · [Filter and compare on RE:VERSE](https://www.rev123.cc/)
 
-A field guide to 42 public projects. Start with the target platform, then check what fits your existing workflow.
+A field guide to 46 public projects. Start with the target platform, then check what fits your existing workflow.
 
 ## Three checks before installing
 
@@ -36,7 +36,7 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | Companion tool | Web / JavaScript | 1110 | 2026-11-24 | [Details](https://www.rev123.cc/tools/firefox-reverse/) |
 | [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | Companion tool | Web / JavaScript | 5 | 2026-08-20 | [Details](https://www.rev123.cc/tools/patchright/) |
 
-## Native binaries (10)
+## Native binaries (13)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
@@ -44,6 +44,9 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | Native binaries | 933 | 2026-12-14 | [Details](https://www.rev123.cc/tools/ida-rs/) |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | Native binaries | 12408 | 2026-10-10 | [Details](https://www.rev123.cc/tools/ghidra/) |
 | [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | Native binaries | 498 | 2026-12-24 | [Details](https://www.rev123.cc/tools/binary-ninja/) |
+| [symgraph/GhidrAssist](https://github.com/symgraph/GhidrAssist) | Companion tool | Native binaries | 795 | 2026-12-12 | [Details](https://www.rev123.cc/tools/ghidrassist/) |
+| [symgraph/IDAssist](https://github.com/symgraph/IDAssist) | Companion tool | Native binaries | 925 | 2026-12-04 | [Details](https://www.rev123.cc/tools/idassist/) |
+| [radareorg/r2ai](https://github.com/radareorg/r2ai) | Companion tool | Native binaries | 560 | 2026-12-26 | [Details](https://www.rev123.cc/tools/r2ai/) |
 | [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) | Companion tool | Native binaries | 7377 | 2026-02-12 | [Details](https://www.rev123.cc/tools/llm4decompile/) |
 | [JusticeRage/Gepetto](https://github.com/JusticeRage/Gepetto) | Companion tool | Native binaries | 3504 | 2026-08-15 | [Details](https://www.rev123.cc/tools/gepetto/) |
 | [Dryxio/reagent](https://github.com/Dryxio/reagent) | Companion tool | Native binaries | 2511 | 2026-09-09 | [Details](https://www.rev123.cc/tools/reagent/) |
@@ -51,7 +54,7 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | Companion tool | Native binaries | 2100 | 2026-07-26 | [Details](https://www.rev123.cc/tools/ida-no-mcp/) |
 | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | Companion tool | Native binaries | 719 | 2026-12-23 | [Details](https://www.rev123.cc/tools/rikugan/) |
 
-## Android (6)
+## Android (7)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
@@ -60,6 +63,7 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [zhizhuodemao/frida-mcp](https://github.com/zhizhuodemao/frida-mcp) | MCP | Android | 126 | 2025-11-04 | [Details](https://www.rev123.cc/tools/frida/) |
 | [zhizhuodemao/android_proxy_mcp](https://github.com/zhizhuodemao/android_proxy_mcp) | MCP | Android | 249 | 2026-02-09 | [Details](https://www.rev123.cc/tools/android-proxy/) |
 | [zhizhuodemao/adb-mcp](https://github.com/zhizhuodemao/adb-mcp) | MCP | Android | 65 | 2025-08-25 | [Details](https://www.rev123.cc/tools/adb/) |
+| [SteynDewald/jadx-ollama-assist](https://github.com/SteynDewald/jadx-ollama-assist) | Companion tool | Android | 4 | 2026-05-25 | [Details](https://www.rev123.cc/tools/jadx-ollama-assist/) |
 | [fyrlove/r0re](https://github.com/fyrlove/r0re) | Companion tool | Android | 277 | 2026-12-10 | [Details](https://www.rev123.cc/tools/r0re/) |
 
 ## iOS (1)
@@ -89,3 +93,5 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 Suggest a project or correction in Issues with a primary source. Thanks to the maintainers and [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) for discovery leads. Check each repository for its own license.
 
 Native analysis discovery: [Awesome REA](https://awesomerea.org/browse/native-analysis/). Check the upstream documentation for details.
+
+Additional plugin discovery: [Awesome AI Reverse Engineering](https://github.com/DiscoverBox/awesome-ai-reverse-engineering).
