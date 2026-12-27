@@ -2,7 +2,7 @@
 
 [简体中文](README_zh-CN.md) · [Filter and compare on RE:VERSE](https://www.rev123.cc/)
 
-A field guide to 38 public projects. Start with the target platform, then check what fits your existing workflow.
+A field guide to 42 public projects. Start with the target platform, then check what fits your existing workflow.
 
 ## Three checks before installing
 
@@ -36,7 +36,7 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | Companion tool | Web / JavaScript | 1110 | 2026-11-24 | [Details](https://www.rev123.cc/tools/firefox-reverse/) |
 | [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | Companion tool | Web / JavaScript | 5 | 2026-08-20 | [Details](https://www.rev123.cc/tools/patchright/) |
 
-## Native binaries (6)
+## Native binaries (10)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
@@ -44,6 +44,10 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 | [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | Native binaries | 933 | 2026-12-14 | [Details](https://www.rev123.cc/tools/ida-rs/) |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | Native binaries | 12408 | 2026-10-10 | [Details](https://www.rev123.cc/tools/ghidra/) |
 | [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | Native binaries | 498 | 2026-12-24 | [Details](https://www.rev123.cc/tools/binary-ninja/) |
+| [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) | Companion tool | Native binaries | 7377 | 2026-02-12 | [Details](https://www.rev123.cc/tools/llm4decompile/) |
+| [JusticeRage/Gepetto](https://github.com/JusticeRage/Gepetto) | Companion tool | Native binaries | 3504 | 2026-08-15 | [Details](https://www.rev123.cc/tools/gepetto/) |
+| [Dryxio/reagent](https://github.com/Dryxio/reagent) | Companion tool | Native binaries | 2511 | 2026-09-09 | [Details](https://www.rev123.cc/tools/reagent/) |
+| [WPeace-HcH/WPeGPT](https://github.com/WPeace-HcH/WPeGPT) | Companion tool | Native binaries | 1431 | 2026-05-27 | [Details](https://www.rev123.cc/tools/wpegpt/) |
 | [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | Companion tool | Native binaries | 2100 | 2026-07-26 | [Details](https://www.rev123.cc/tools/ida-no-mcp/) |
 | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | Companion tool | Native binaries | 719 | 2026-12-23 | [Details](https://www.rev123.cc/tools/rikugan/) |
 
@@ -83,3 +87,5 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 ## Contributions and credits
 
 Suggest a project or correction in Issues with a primary source. Thanks to the maintainers and [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) for discovery leads. Check each repository for its own license.
+
+Native analysis discovery: [Awesome REA](https://awesomerea.org/browse/native-analysis/). Check the upstream documentation for details.

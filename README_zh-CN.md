@@ -2,7 +2,7 @@
 
 [English](README.md) · [在 RE:VERSE 中筛选与对比](https://www.rev123.cc/zh/)
 
-收录 38 个公开项目。只想知道从哪看？先选目标平台，再按你的工作环境排除不合适的项目。
+收录 42 个公开项目。只想知道从哪看？先选目标平台，再按你的工作环境排除不合适的项目。
 
 ## 选型前先问三件事
 
@@ -36,7 +36,7 @@
 | [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | 工具 / 配套 | Web / JavaScript | 1110 | 2026-11-24 | [详情](https://www.rev123.cc/zh/tools/firefox-reverse/) |
 | [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | 工具 / 配套 | Web / JavaScript | 5 | 2026-08-20 | [详情](https://www.rev123.cc/zh/tools/patchright/) |
 
-## 原生二进制 (6)
+## 原生二进制 (10)
 
 | 原仓库 | 类型 | 平台 | Star | 最近推送 | 选型资料 |
 | --- | --- | --- | ---: | --- | --- |
@@ -44,6 +44,10 @@
 | [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | 原生二进制 | 933 | 2026-12-14 | [详情](https://www.rev123.cc/zh/tools/ida-rs/) |
 | [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | 原生二进制 | 12408 | 2026-10-10 | [详情](https://www.rev123.cc/zh/tools/ghidra/) |
 | [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | 原生二进制 | 498 | 2026-12-24 | [详情](https://www.rev123.cc/zh/tools/binary-ninja/) |
+| [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) | 工具 / 配套 | 原生二进制 | 7377 | 2026-02-12 | [详情](https://www.rev123.cc/zh/tools/llm4decompile/) |
+| [JusticeRage/Gepetto](https://github.com/JusticeRage/Gepetto) | 工具 / 配套 | 原生二进制 | 3504 | 2026-08-15 | [详情](https://www.rev123.cc/zh/tools/gepetto/) |
+| [Dryxio/reagent](https://github.com/Dryxio/reagent) | 工具 / 配套 | 原生二进制 | 2511 | 2026-09-09 | [详情](https://www.rev123.cc/zh/tools/reagent/) |
+| [WPeace-HcH/WPeGPT](https://github.com/WPeace-HcH/WPeGPT) | 工具 / 配套 | 原生二进制 | 1431 | 2026-05-27 | [详情](https://www.rev123.cc/zh/tools/wpegpt/) |
 | [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | 工具 / 配套 | 原生二进制 | 2100 | 2026-07-26 | [详情](https://www.rev123.cc/zh/tools/ida-no-mcp/) |
 | [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | 工具 / 配套 | 原生二进制 | 719 | 2026-12-23 | [详情](https://www.rev123.cc/zh/tools/rikugan/) |
 
@@ -83,3 +87,5 @@
 ## 投稿与致谢
 
 通过 Issues 推荐项目或纠错，请附一手来源。感谢各项目维护者及 [darbra/awesome-ai-reverse](https://github.com/darbra/awesome-ai-reverse) 提供线索。项目各自的许可证以原仓库为准。
+
+原生逆向工具线索：[Awesome REA](https://awesomerea.org/zh/browse/native-analysis/)。条目以项目官方文档为准。
