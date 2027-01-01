@@ -2,7 +2,7 @@
 
 [简体中文](README_zh-CN.md) · [Filter and compare on RE:VERSE](https://www.rev123.cc/)
 
-A field guide to 55 public projects. Start with the target platform, then check what fits your existing workflow.
+A field guide to 56 public projects. Start with the target platform, then check what fits your existing workflow.
 
 ## Three checks before installing
 
@@ -12,62 +12,63 @@ A field guide to 55 public projects. Start with the target platform, then check 
 
 Multi-platform projects appear only under Cross-platform. Each row links to the original repository and a bilingual profile. Entries are based on public documentation, not installation tests. Use only on your own or authorized projects.
 
-## Web / JavaScript (20)
+## Web / JavaScript (21)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
-| [WhiteNightShadow/hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Skill | Web / JavaScript | 1481 | 2026-12-30 | [Details](https://www.rev123.cc/tools/hello/) |
-| [Fausto-404/js-reverse-automation--skill](https://github.com/Fausto-404/js-reverse-automation--skill) | Skill | Web / JavaScript | 626 | 2026-10-10 | [Details](https://www.rev123.cc/tools/js-automation/) |
+| [WhiteNightShadow/hello_js_reverse_skill](https://github.com/WhiteNightShadow/hello_js_reverse_skill) | Skill | Web / JavaScript | 1485 | 2026-12-30 | [Details](https://www.rev123.cc/tools/hello/) |
+| [Fausto-404/js-reverse-automation--skill](https://github.com/Fausto-404/js-reverse-automation--skill) | Skill | Web / JavaScript | 625 | 2026-10-10 | [Details](https://www.rev123.cc/tools/js-automation/) |
 | [wuji66dde/jshook-skill](https://github.com/wuji66dde/jshook-skill) | Skill | Web / JavaScript | 276 | 2026-02-11 | [Details](https://www.rev123.cc/tools/jshook-skill/) |
-| [lwjjike/xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill) | Skill | Web / JavaScript | 404 | 2026-07-21 | [Details](https://www.rev123.cc/tools/xbs/) |
+| [lwjjike/xbsReverseSkill](https://github.com/lwjjike/xbsReverseSkill) | Skill | Web / JavaScript | 405 | 2026-07-21 | [Details](https://www.rev123.cc/tools/xbs/) |
 | [zhizhuodemao/js-env-patcher](https://github.com/zhizhuodemao/js-env-patcher) | Skill | Web / JavaScript | 89 | 2026-03-19 | [Details](https://www.rev123.cc/tools/js-env-patcher/) |
-| [715494637/reverse-skill](https://github.com/715494637/reverse-skill) | Skill | Web / JavaScript | 402 | 2026-05-02 | [Details](https://www.rev123.cc/tools/reverse/) |
-| [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Skill | Web / JavaScript | 2937 | 2026-12-03 | [Details](https://www.rev123.cc/tools/hack-skills/) |
-| [NoOne-hub/JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP) | MCP | Web / JavaScript | 1078 | 2026-05-31 | [Details](https://www.rev123.cc/tools/jsr/) |
-| [WhiteNightShadow/camoufox-reverse-mcp](https://github.com/WhiteNightShadow/camoufox-reverse-mcp) | MCP | Web / JavaScript | 630 | 2026-12-30 | [Details](https://www.rev123.cc/tools/camoufox-reverse/) |
-| [zhizhuodemao/js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | MCP | Web / JavaScript | 3177 | 2026-12-29 | [Details](https://www.rev123.cc/tools/js-reverse-mcp/) |
+| [715494637/reverse-skill](https://github.com/715494637/reverse-skill) | Skill | Web / JavaScript | 403 | 2026-05-02 | [Details](https://www.rev123.cc/tools/reverse/) |
+| [yaklang/hack-skills](https://github.com/yaklang/hack-skills) | Skill | Web / JavaScript | 2942 | 2026-12-03 | [Details](https://www.rev123.cc/tools/hack-skills/) |
+| [NoOne-hub/JSReverser-MCP](https://github.com/NoOne-hub/JSReverser-MCP) | MCP | Web / JavaScript | 1079 | 2026-05-31 | [Details](https://www.rev123.cc/tools/jsr/) |
+| [WhiteNightShadow/camoufox-reverse-mcp](https://github.com/WhiteNightShadow/camoufox-reverse-mcp) | MCP | Web / JavaScript | 634 | 2026-12-30 | [Details](https://www.rev123.cc/tools/camoufox-reverse/) |
+| [zhizhuodemao/js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | MCP | Web / JavaScript | 3179 | 2026-12-29 | [Details](https://www.rev123.cc/tools/js-reverse-mcp/) |
 | [vs-olitus/AntiDebug_Breaker_mcp](https://github.com/vs-olitus/AntiDebug_Breaker_mcp) | MCP | Web / JavaScript | 161 | 2026-01-30 | [Details](https://www.rev123.cc/tools/antidebug/) |
-| [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | MCP | Web / JavaScript | 2202 | 2026-12-27 | [Details](https://www.rev123.cc/tools/jshookmcp/) |
+| [vmoranv/jshookmcp](https://github.com/vmoranv/jshookmcp) | MCP | Web / JavaScript | 2203 | 2026-12-31 | [Details](https://www.rev123.cc/tools/jshookmcp/) |
 | [xuange520/ruishu-mcp](https://github.com/xuange520/ruishu-mcp) | MCP | Web / JavaScript | N/A | N/A | [Details](https://www.rev123.cc/tools/ruishu/) |
+| [JetBrains/hexana](https://github.com/JetBrains/hexana) | MCP | Web / JavaScript | 33 | 2026-12-31 | [Details](https://www.rev123.cc/tools/hexana/) |
 | [wxhzhwxhzh/DrissionPageMCP](https://github.com/wxhzhwxhzh/DrissionPageMCP) | MCP | Web / JavaScript | 241 | 2026-02-12 | [Details](https://www.rev123.cc/tools/drissionpage/) |
-| [whit3rabbit/camoufox-mcp](https://github.com/whit3rabbit/camoufox-mcp) | MCP | Web / JavaScript | 61 | 2026-12-27 | [Details](https://www.rev123.cc/tools/camoufox/) |
+| [whit3rabbit/camoufox-mcp](https://github.com/whit3rabbit/camoufox-mcp) | MCP | Web / JavaScript | 61 | 2026-12-31 | [Details](https://www.rev123.cc/tools/camoufox/) |
 | [heizaheiza/Charles-mcp](https://github.com/heizaheiza/Charles-mcp) | MCP | Web / JavaScript | 338 | 2026-06-23 | [Details](https://www.rev123.cc/tools/charles/) |
-| [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | MCP | Web / JavaScript | 4038 | 2026-12-11 | [Details](https://www.rev123.cc/tools/anything-analyzer/) |
-| [jehna/humanify](https://github.com/jehna/humanify) | Companion tool | Web / JavaScript | 3327 | 2026-11-17 | [Details](https://www.rev123.cc/tools/humanify/) |
-| [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | Companion tool | Web / JavaScript | 1121 | 2026-12-30 | [Details](https://www.rev123.cc/tools/firefox-reverse/) |
+| [Mouseww/anything-analyzer](https://github.com/Mouseww/anything-analyzer) | MCP | Web / JavaScript | 4054 | 2026-12-11 | [Details](https://www.rev123.cc/tools/anything-analyzer/) |
+| [jehna/humanify](https://github.com/jehna/humanify) | Companion tool | Web / JavaScript | 3328 | 2026-11-17 | [Details](https://www.rev123.cc/tools/humanify/) |
+| [WhiteNightShadow/firefox-reverse](https://github.com/WhiteNightShadow/firefox-reverse) | Companion tool | Web / JavaScript | 1123 | 2026-12-30 | [Details](https://www.rev123.cc/tools/firefox-reverse/) |
 | [zhizhuodemao/patchright-mcp](https://github.com/zhizhuodemao/patchright-mcp) | Companion tool | Web / JavaScript | 5 | 2026-12-28 | [Details](https://www.rev123.cc/tools/patchright/) |
 
 ## Binary analysis (18)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
-| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | MCP | Binary analysis | 13904 | 2026-12-02 | [Details](https://www.rev123.cc/tools/ida-pro/) |
+| [mrexodia/ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | MCP | Binary analysis | 13910 | 2026-12-02 | [Details](https://www.rev123.cc/tools/ida-pro/) |
 | [blacktop/ida-mcp-rs](https://github.com/blacktop/ida-mcp-rs) | MCP | Binary analysis | 935 | 2026-12-14 | [Details](https://www.rev123.cc/tools/ida-rs/) |
 | [hqkh4nh/dejared-mcp](https://github.com/hqkh4nh/dejared-mcp) | MCP | Binary analysis | 12 | 2026-11-07 | [Details](https://www.rev123.cc/tools/dejared-mcp/) |
 | [sunlifeng/jdec-local](https://github.com/sunlifeng/jdec-local) | MCP | Binary analysis | 1 | 2026-12-20 | [Details](https://www.rev123.cc/tools/jdec-local/) |
 | [pardeike/DecompilerServer](https://github.com/pardeike/DecompilerServer) | MCP | Binary analysis | 140 | 2026-11-22 | [Details](https://www.rev123.cc/tools/decompiler-server/) |
-| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | Binary analysis | 12439 | 2026-10-10 | [Details](https://www.rev123.cc/tools/ghidra/) |
+| [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP) | MCP | Binary analysis | 12447 | 2026-10-10 | [Details](https://www.rev123.cc/tools/ghidra/) |
 | [fosdickio/binary_ninja_mcp](https://github.com/fosdickio/binary_ninja_mcp) | MCP | Binary analysis | 500 | 2026-12-24 | [Details](https://www.rev123.cc/tools/binary-ninja/) |
 | [syssec-utd/pylingual](https://github.com/syssec-utd/pylingual) | Companion tool | Binary analysis | 1465 | 2026-12-21 | [Details](https://www.rev123.cc/tools/pylingual/) |
 | [cyberark/ByteCodeLLM](https://github.com/cyberark/ByteCodeLLM) | Companion tool | Binary analysis | 63 | 2024-12-09 | [Details](https://www.rev123.cc/tools/bytecodellm/) |
-| [symgraph/GhidrAssist](https://github.com/symgraph/GhidrAssist) | Companion tool | Binary analysis | 799 | 2026-12-12 | [Details](https://www.rev123.cc/tools/ghidrassist/) |
+| [symgraph/GhidrAssist](https://github.com/symgraph/GhidrAssist) | Companion tool | Binary analysis | 800 | 2026-12-12 | [Details](https://www.rev123.cc/tools/ghidrassist/) |
 | [symgraph/IDAssist](https://github.com/symgraph/IDAssist) | Companion tool | Binary analysis | 927 | 2026-12-04 | [Details](https://www.rev123.cc/tools/idassist/) |
 | [radareorg/r2ai](https://github.com/radareorg/r2ai) | Companion tool | Binary analysis | 561 | 2026-12-28 | [Details](https://www.rev123.cc/tools/r2ai/) |
-| [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) | Companion tool | Binary analysis | 7388 | 2026-02-12 | [Details](https://www.rev123.cc/tools/llm4decompile/) |
+| [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) | Companion tool | Binary analysis | 7389 | 2026-02-12 | [Details](https://www.rev123.cc/tools/llm4decompile/) |
 | [JusticeRage/Gepetto](https://github.com/JusticeRage/Gepetto) | Companion tool | Binary analysis | 3503 | 2026-08-15 | [Details](https://www.rev123.cc/tools/gepetto/) |
 | [Dryxio/reagent](https://github.com/Dryxio/reagent) | Companion tool | Binary analysis | 2513 | 2026-09-09 | [Details](https://www.rev123.cc/tools/reagent/) |
-| [WPeace-HcH/WPeGPT](https://github.com/WPeace-HcH/WPeGPT) | Companion tool | Binary analysis | 1432 | 2026-05-27 | [Details](https://www.rev123.cc/tools/wpegpt/) |
-| [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | Companion tool | Binary analysis | 2103 | 2026-07-26 | [Details](https://www.rev123.cc/tools/ida-no-mcp/) |
-| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | Companion tool | Binary analysis | 722 | 2026-12-28 | [Details](https://www.rev123.cc/tools/rikugan/) |
+| [WPeace-HcH/WPeGPT](https://github.com/WPeace-HcH/WPeGPT) | Companion tool | Binary analysis | 1431 | 2026-05-27 | [Details](https://www.rev123.cc/tools/wpegpt/) |
+| [P4nda0s/IDA-NO-MCP](https://github.com/P4nda0s/IDA-NO-MCP) | Companion tool | Binary analysis | 2105 | 2026-07-26 | [Details](https://www.rev123.cc/tools/ida-no-mcp/) |
+| [buzzer-re/Rikugan](https://github.com/buzzer-re/Rikugan) | Companion tool | Binary analysis | 723 | 2026-12-28 | [Details](https://www.rev123.cc/tools/rikugan/) |
 
 ## Android (9)
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
-| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | Skill | Android | 9008 | 2026-12-15 | [Details](https://www.rev123.cc/tools/android/) |
+| [SimoneAvogadro/android-reverse-engineering-skill](https://github.com/SimoneAvogadro/android-reverse-engineering-skill) | Skill | Android | 9015 | 2026-12-15 | [Details](https://www.rev123.cc/tools/android/) |
 | [jygzyc/decx](https://github.com/jygzyc/decx) | MCP | Android | 79 | 2026-12-25 | [Details](https://www.rev123.cc/tools/decx/) |
 | [1013503897/jadx-headless-mcp](https://github.com/1013503897/jadx-headless-mcp) | MCP | Android | 220 | 2026-12-28 | [Details](https://www.rev123.cc/tools/jadx-headless-mcp/) |
-| [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | MCP | Android | 3128 | 2026-12-01 | [Details](https://www.rev123.cc/tools/jadx/) |
+| [zinja-coder/jadx-ai-mcp](https://github.com/zinja-coder/jadx-ai-mcp) | MCP | Android | 3130 | 2026-12-01 | [Details](https://www.rev123.cc/tools/jadx/) |
 | [zhizhuodemao/frida-mcp](https://github.com/zhizhuodemao/frida-mcp) | MCP | Android | 125 | 2025-11-04 | [Details](https://www.rev123.cc/tools/frida/) |
 | [zhizhuodemao/android_proxy_mcp](https://github.com/zhizhuodemao/android_proxy_mcp) | MCP | Android | 247 | 2026-02-09 | [Details](https://www.rev123.cc/tools/android-proxy/) |
 | [zhizhuodemao/adb-mcp](https://github.com/zhizhuodemao/adb-mcp) | MCP | Android | 65 | 2025-08-25 | [Details](https://www.rev123.cc/tools/adb/) |
@@ -78,7 +79,7 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
-| [witchan/ios-mcp](https://github.com/witchan/ios-mcp) | MCP | iOS | 736 | 2026-09-27 | [Details](https://www.rev123.cc/tools/ios-mcp/) |
+| [witchan/ios-mcp](https://github.com/witchan/ios-mcp) | MCP | iOS | 737 | 2026-09-27 | [Details](https://www.rev123.cc/tools/ios-mcp/) |
 
 ## Mini apps (1)
 
@@ -90,10 +91,10 @@ Multi-platform projects appear only under Cross-platform. Each row links to the 
 
 | Repository | Type | Platform | Stars | Last push | Profile |
 | --- | --- | --- | ---: | --- | --- |
-| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Skill | Web / JavaScript, Android, Binary analysis | 47039 | 2026-12-20 | [Details](https://www.rev123.cc/tools/reverse-router/) |
+| [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) | Skill | Web / JavaScript, Android, Binary analysis | 47089 | 2026-12-31 | [Details](https://www.rev123.cc/tools/reverse-router/) |
 | [manyuegong33/r0crawl_skills](https://github.com/manyuegong33/r0crawl_skills) | Skill pack | Web / JavaScript, Android, iOS, Binary analysis | 398 | 2026-09-20 | [Details](https://www.rev123.cc/tools/r0/) |
 | [RuoJi6/ctf-prompt-converter](https://github.com/RuoJi6/ctf-prompt-converter) | Skill | Web / JavaScript, Binary analysis | 47 | 2026-04-07 | [Details](https://www.rev123.cc/tools/ctf-prompts/) |
-| [s7safe/android-h1](https://github.com/s7safe/android-h1) | Skill | Android, iOS | 225 | 2026-04-19 | [Details](https://www.rev123.cc/tools/android-h1/) |
+| [s7safe/android-h1](https://github.com/s7safe/android-h1) | Skill | Android, iOS | 226 | 2026-04-19 | [Details](https://www.rev123.cc/tools/android-h1/) |
 | [president-xd/revula](https://github.com/president-xd/revula) | MCP | Android, Binary analysis | 94 | 2026-08-16 | [Details](https://www.rev123.cc/tools/revula/) |
 | [Initial-One/Java-humanify](https://github.com/Initial-One/Java-humanify) | Companion tool | Android, Binary analysis | 154 | 2025-10-30 | [Details](https://www.rev123.cc/tools/java-humanify/) |
 
